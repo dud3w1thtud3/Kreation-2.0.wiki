@@ -11,5 +11,34 @@ Kreation can be used like any other bot. Just run k!help and view the list of al
 ## Basic Setup 
 
 ### Step 1:
-Put the Kreatio
+Put the Kreation role above most of the common roles (or put it at the top-most)
+
+
+![](https://cdn.discordapp.com/attachments/865120359346339851/898624661720539226/ezgif.com-gif-maker.gif)
+
+### Step 2:
+
+Set a mute role by executing the k!setmrole command
+
+Usage: k!setmrole @mutedrolename
+
+A muted role is a role which the bot gives to user on executing k!mute. k!mute mutes a user you have mentioned (k!mute @username). The role is given and it prevents the mentioned person in k!mute from talking in the server until unmuted (k!unmute).
+When a mute role is set, the role gets modified in a way that whoever has the role will not be able to talk in your server.
+
+An Easy Way To Set Up A Mute Role:
+
+Step 1:
+Make a role called Muted
+
+![](https://cdn.discordapp.com/attachments/897896325453078538/898636770630057984/dfdghjk.PNG)
+
+
+Step 2:
+Move the role to the top (just like how the Kreation 2.0 role was moved), but right just below the bot's role
+
+![](https://cdn.discordapp.com/attachments/897896325453078538/898637603715305542/jnkm.PNG)
+
+Step 3:
+Run the command (Mention the role too)
+
 

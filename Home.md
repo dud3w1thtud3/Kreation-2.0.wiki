@@ -8,3 +8,8 @@ Probably. If you have a server with lots of members and you wish to make sure th
 
 Kreation can be used like any other bot. Just run k!help and view the list of all available commands. To know what a command does, just run the command (with no arguments. Example: Just run k!ban without mentioning any user)
 
+## Basic Setup 
+
+### Step 1:
+Put the Kreatio
+

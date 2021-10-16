@@ -42,3 +42,23 @@ Step 3:
 Run the command (Mention the role too)
 
 ![](https://cdn.discordapp.com/attachments/897896325453078538/898834116848525352/srdtfyjghjk.PNG)
+
+This should complete the Mute Role setup 
+
+### Step 3
+
+The right role order
+
+Take these roles for example:
+
+![](https://cdn.discordapp.com/attachments/889588575329468426/898838408837885992/sdghjbkl.PNG)
+
+Here, the Guy role is a role all members have, Cool Guy is a role which only a few members can have, Big Guy is a role moderators have, and asdfghjkszdkymhfnkxfjhn is a role administrators have.
+
+If you want only the owner of the server to mute members, have the role order like this:
+
+![](https://cdn.discordapp.com/attachments/889588575329468426/898838408837885992/sdghjbkl.PNG)
+
+If you want only the owner and the admins to mute members, have the role order like this:
+
+![](https://cdn.discordapp.com/attachments/767223481678299178/898839679368065104/ycgvuhbkk.PNG)

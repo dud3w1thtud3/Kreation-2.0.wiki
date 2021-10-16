@@ -41,4 +41,4 @@ Move the role to the top (just like how the Kreation 2.0 role was moved), but ri
 Step 3:
 Run the command (Mention the role too)
 
-
+![](https://cdn.discordapp.com/attachments/897896325453078538/898834116848525352/srdtfyjghjk.PNG)

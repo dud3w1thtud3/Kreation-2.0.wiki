@@ -62,3 +62,9 @@ If you want only the owner of the server to mute members, have the role order li
 If you want only the owner and the admins to mute members, have the role order like this:
 
 ![](https://cdn.discordapp.com/attachments/767223481678299178/898839679368065104/ycgvuhbkk.PNG)
+
+If you want only the owner, admins and moderators to mute members, have the role order like this:
+
+![](https://cdn.discordapp.com/attachments/865120359346339851/898840406924607498/rzyjjzryjryjyzrgfn.PNG)
+
+This is all you need to set up Kreation 2.0 in your server

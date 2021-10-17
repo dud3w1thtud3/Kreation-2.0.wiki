@@ -68,3 +68,5 @@ If you want only the owner, admins and moderators to mute members, have the role
 ![](https://cdn.discordapp.com/attachments/865120359346339851/898840406924607498/rzyjjzryjryjyzrgfn.PNG)
 
 This is all you need to set up Kreation 2.0 in your server
+
+Commands usage [here](https://github.com/dud3w1thtud3/Kreation-2.0/wiki/Kreation-2.0-commands)

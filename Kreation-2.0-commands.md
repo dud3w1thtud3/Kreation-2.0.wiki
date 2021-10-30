@@ -17,3 +17,6 @@ To unmute, type k!unmute @username
 
  Usage: k!kick @username
 
+### Ban
+
+Command: k!ban

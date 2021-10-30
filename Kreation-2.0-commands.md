@@ -12,3 +12,8 @@ Before muting a user, [set a mute role](https://github.com/dud3w1thtud3/Kreation
 
 To unmute, type k!unmute @username
 
+### Kick
+ Command: k!kick @username
+
+ Usage: k!kick @username
+

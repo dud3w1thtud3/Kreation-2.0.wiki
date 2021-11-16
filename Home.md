@@ -43,6 +43,11 @@ Run the command (Mention the role too)
 
 ![](https://cdn.discordapp.com/attachments/897896325453078538/898834116848525352/srdtfyjghjk.PNG)
 
+Alternate Way:
+Use a another bot's mute role
+
+Example: Mute someone with another bot (make sure the mute works). Check he muted user's profile to see a mute role (Example: Muted). Type k!setmrole @muted.
+
 This should complete the Mute Role setup 
 
 ### Step 3

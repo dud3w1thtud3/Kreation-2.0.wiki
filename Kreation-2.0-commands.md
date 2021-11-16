@@ -20,3 +20,20 @@ To unmute, type k!unmute @username
 ### Ban
 
 Command: k!ban
+
+Usage: k!ban @user 
+
+
+### Decancer
+
+Note: This isn't like the decancer command of other bots. This command gives a random nickname to the person mentioned.
+
+Command: k!decancer
+
+Usage: k!decancer @user
+
+### Purge
+
+Command: k!purge
+
+Usage: k!purge 15 (maximum 100, minimum 1) or k!purge max

@@ -37,3 +37,21 @@ Usage: k!decancer @user
 Command: k!purge
 
 Usage: k!purge 15 (maximum 100, minimum 1) or k!purge max
+
+### Create a channel 
+
+Command: k!createtext [channel name] 
+
+Usage: k!createtext memes
+
+### Create a role
+
+Command: k!createrole [[Hex CODE](https://htmlcolorcodes.com/)] [role name]
+
+Usage: k!createrole 5yjf58 Giveaways
+
+### Create a channel (voice)
+
+Command: k!createvc [channel name]
+
+Usage: k!createvc Hardbass
